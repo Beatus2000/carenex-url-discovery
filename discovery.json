@@ -1,1 +1,8 @@
-{"url":"https://adopted-mice-linked-ports.trycloudflare.com","status":"online","port":5318,"updated_at":"2026-12-23T11:52:14Z"}
+{
+  "url": "",
+  "status": "offline",
+  "port": 5318,
+  "updated_at": "2026-12-23T17:21:35Z",
+  "service": "bes-carenex",
+  "runtime": "5.33.10-r6p467"
+}
