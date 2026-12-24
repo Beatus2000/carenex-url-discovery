@@ -1,10 +1,1 @@
-{
-  "url": "https://recipient-blog-language-realize.trycloudflare.com",
-  "status": "online",
-  "port": 5318,
-  "service": "bes-carenex",
-  "updated_at": "2026-12-24T17:57:12.462008Z",
-  "checked_at": "2026-12-24T05:56:47Z",
-  "ngrok_url": "",
-  "public_url": "https://recipient-blog-language-realize.trycloudflare.com"
-}
+{"service":"bes-carenex","url":"","public_url":"","status":"offline","port":5318,"updated_at":"2026-12-24T19:49:36Z"}
