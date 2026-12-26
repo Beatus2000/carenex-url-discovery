@@ -2,10 +2,10 @@
   "service": "bes-carenex",
   "port": 5318,
   "status": "online",
-  "public_url": "https://correspondence-brochures-ran-informational.trycloudflare.com",
-  "url": "https://correspondence-brochures-ran-informational.trycloudflare.com",
+  "public_url": "https://valves-remaining-boulder-whole.trycloudflare.com",
+  "url": "https://valves-remaining-boulder-whole.trycloudflare.com",
   "lan_urls": [
     "http://10.7.202.167:5318"
   ],
-  "updated_at": "2026-12-26T21:49:32Z"
+  "updated_at": "2026-12-26T22:09:37Z"
 }
