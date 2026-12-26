@@ -1,11 +1,11 @@
 {
   "service": "bes-carenex",
   "port": 5318,
-  "status": "online",
-  "public_url": "https://oscar-christopher-pregnant-behaviour.trycloudflare.com",
-  "url": "https://oscar-christopher-pregnant-behaviour.trycloudflare.com",
+  "status": "offline",
+  "public_url": "",
+  "url": "",
   "lan_urls": [
     "http://10.7.202.167:5318"
   ],
-  "updated_at": "2026-12-26T19:06:56.477332+00:00"
+  "updated_at": "2026-12-26T19:09:21.136545+00:00"
 }
