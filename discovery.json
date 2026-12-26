@@ -2,10 +2,10 @@
   "service": "bes-carenex",
   "port": 5318,
   "status": "online",
-  "public_url": "https://better-sale-metadata-they.trycloudflare.com",
-  "url": "https://better-sale-metadata-they.trycloudflare.com",
+  "public_url": "https://drew-powers-fever-tracy.trycloudflare.com",
+  "url": "https://drew-powers-fever-tracy.trycloudflare.com",
   "lan_urls": [
     "http://10.7.202.167:5318"
   ],
-  "updated_at": "2026-12-26T21:43:58.375540+00:00"
+  "updated_at": "2026-12-26T21:47:31Z"
 }
