@@ -2,10 +2,11 @@
   "service": "bes-carenex",
   "port": 5318,
   "status": "online",
-  "public_url": "https://macro-doctrine-cornwall-soap.trycloudflare.com",
+  "public_url": "https://chemistry-purpose-particular-complement.trycloudflare.com",
   "url": "https://chemistry-purpose-particular-complement.trycloudflare.com",
   "lan_urls": [
     "http://10.7.202.167:5318"
   ],
-  "updated_at": "2026-12-27T18:00:36.657Z"
+  "updated_at": "2026-12-27T18:04:05.303Z",
+  "version": "5.33.10-r6p486-v1.9"
 }
