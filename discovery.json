@@ -2,10 +2,10 @@
   "service": "bes-carenex",
   "port": 5318,
   "status": "online",
-  "public_url": "https://marker-thus-assign-peer.trycloudflare.com",
-  "url": "https://marker-thus-assign-peer.trycloudflare.com",
+  "public_url": "https://macro-doctrine-cornwall-soap.trycloudflare.com",
+  "url": "https://macro-doctrine-cornwall-soap.trycloudflare.com",
   "lan_urls": [
     "http://10.7.202.167:5318"
   ],
-  "updated_at": "2026-12-27T09:52:00Z"
+  "updated_at": "2026-12-27T14:59:38Z"
 }
