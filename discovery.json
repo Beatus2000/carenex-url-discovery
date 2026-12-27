@@ -2,10 +2,10 @@
   "service": "bes-carenex",
   "port": 5318,
   "status": "online",
-  "public_url": "https://confirmed-terminology-told-media.trycloudflare.com",
-  "url": "https://confirmed-terminology-told-media.trycloudflare.com",
+  "public_url": "https://rates-permanent-henderson-differential.trycloudflare.com",
+  "url": "https://rates-permanent-henderson-differential.trycloudflare.com",
   "lan_urls": [
     "http://10.7.202.167:5318"
   ],
-  "updated_at": "2026-12-27T05:00:31Z"
+  "updated_at": "2026-12-27T05:07:47Z"
 }
