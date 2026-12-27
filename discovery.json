@@ -2,11 +2,11 @@
   "service": "bes-carenex",
   "port": 5318,
   "status": "online",
-  "public_url": "https://performed-aerospace-been-extended.trycloudflare.com",
-  "url": "https://performed-aerospace-been-extended.trycloudflare.com",
+  "public_url": "https://rate-festivals-socket-luggage.trycloudflare.com",
+  "url": "https://rate-festivals-socket-luggage.trycloudflare.com",
   "lan_urls": [
     "http://10.7.202.167:5318"
   ],
-  "updated_at": "2026-12-27T18:06:19.379Z",
+  "updated_at": "2026-12-27T18:14:44.284Z",
   "version": "5.33.10-r6p486-v1.9"
 }
