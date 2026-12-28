@@ -2,12 +2,12 @@
   "service": "bes-carenex",
   "port": 5324,
   "status": "online",
-  "public_url": "https://leader-dish-seconds-offline.trycloudflare.com",
-  "url": "https://leader-dish-seconds-offline.trycloudflare.com",
+  "public_url": "https://duration-twice-decreased-python.trycloudflare.com",
+  "url": "https://duration-twice-decreased-python.trycloudflare.com",
   "lan_urls": [
     "http://10.7.202.167:5318"
   ],
-  "updated_at": "2026-12-28T14:37:12.684253+00:00",
+  "updated_at": "2026-12-28T14:46:14.873718+00:00",
   "version": "2.10.0-r6p487",
   "build": "CARENEX-V2.10-RECOVERY-REACHABILITY-PHARMACY-LESSONS"
 }
