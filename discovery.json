@@ -1,12 +1,13 @@
 {
   "service": "bes-carenex",
-  "port": 5318,
+  "port": 5317,
   "status": "online",
-  "public_url": "https://rate-festivals-socket-luggage.trycloudflare.com",
-  "url": "https://rate-festivals-socket-luggage.trycloudflare.com",
+  "public_url": "https://eternal-dependence-hampton-deferred.trycloudflare.com",
+  "url": "https://eternal-dependence-hampton-deferred.trycloudflare.com",
   "lan_urls": [
     "http://10.7.202.167:5318"
   ],
-  "updated_at": "2026-12-27T19:04:41.314Z",
-  "version": "5.33.10-r6p486-v1.9"
+  "updated_at": "2026-12-28T12:03:47.497621+00:00",
+  "version": "2.10.0-r6p487",
+  "build": "CARENEX-V2.10-RECOVERY-REACHABILITY-PHARMACY-LESSONS"
 }
