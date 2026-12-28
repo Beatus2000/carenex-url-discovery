@@ -1,11 +1,13 @@
 {
   "service": "bes-carenex",
-  "port": 5317,
-  "status": "offline",
-  "public_url": "",
-  "url": "",
-  "lan_urls": [],
-  "updated_at": "2026-12-28T19:44:28.103663+00:00",
+  "port": 5324,
+  "status": "online",
+  "public_url": "https://paul-toner-common-bowl.trycloudflare.com",
+  "url": "https://paul-toner-common-bowl.trycloudflare.com",
+  "lan_urls": [
+    "http://10.20.0.197:5324/"
+  ],
+  "updated_at": "2026-12-28T21:36:45.700893+00:00",
   "version": "2.10.0-r6p487",
   "build": "CARENEX-V2.10-RECOVERY-REACHABILITY-PHARMACY-LESSONS",
   "release": "bes CARENEX V1.24",
