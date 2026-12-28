@@ -2,12 +2,12 @@
   "service": "bes-carenex",
   "port": 5317,
   "status": "online",
-  "public_url": "https://rocket-opinions-barn-hosts.trycloudflare.com",
-  "url": "https://rocket-opinions-barn-hosts.trycloudflare.com",
+  "public_url": "https://cube-benefits-drops-refine.trycloudflare.com",
+  "url": "https://cube-benefits-drops-refine.trycloudflare.com",
   "lan_urls": [
     "http://10.7.202.167:5318"
   ],
-  "updated_at": "2026-12-28T12:17:00.306073+00:00",
+  "updated_at": "2026-12-28T12:18:32.356463+00:00",
   "version": "2.10.0-r6p487",
   "build": "CARENEX-V2.10-RECOVERY-REACHABILITY-PHARMACY-LESSONS"
 }
