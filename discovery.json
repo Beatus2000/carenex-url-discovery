@@ -2,12 +2,13 @@
   "service": "bes-carenex",
   "port": 5324,
   "status": "online",
-  "public_url": "https://duration-twice-decreased-python.trycloudflare.com",
-  "url": "https://duration-twice-decreased-python.trycloudflare.com",
+  "public_url": "https://questionnaire-battle-undertake-tries.trycloudflare.com",
+  "url": "https://questionnaire-battle-undertake-tries.trycloudflare.com",
   "lan_urls": [
-    "http://10.7.202.167:5318"
+    "http://10.20.0.197:5324/"
   ],
-  "updated_at": "2026-12-28T14:46:14.873718+00:00",
+  "updated_at": "2026-12-28T18:42:16.909761+00:00",
   "version": "2.10.0-r6p487",
-  "build": "CARENEX-V2.10-RECOVERY-REACHABILITY-PHARMACY-LESSONS"
+  "build": "CARENEX-V2.10-RECOVERY-REACHABILITY-PHARMACY-LESSONS",
+  "release": "bes CARENEX V1.24"
 }
