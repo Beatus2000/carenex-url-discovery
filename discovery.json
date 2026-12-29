@@ -6,9 +6,9 @@
   "release": "bes CARENEX V1.35",
   "build": "CARENEX-V1.35-ROLE-EXECUTION",
   "port": 5318,
-  "url": "https://universal-once-mating-hello.trycloudflare.com",
-  "public_url": "https://universal-once-mating-hello.trycloudflare.com",
-  "health_url": "https://universal-once-mating-hello.trycloudflare.com/api/__runtime-health",
-  "updated_at": "2026-12-29T12:56:50.081044+00:00",
+  "url": "https://studying-contacting-belts-ottawa.trycloudflare.com",
+  "public_url": "https://studying-contacting-belts-ottawa.trycloudflare.com",
+  "health_url": "https://studying-contacting-belts-ottawa.trycloudflare.com/api/__runtime-health",
+  "updated_at": "2026-12-29T17:09:32.404563+00:00",
   "source": "termux-cloudflare"
 }
