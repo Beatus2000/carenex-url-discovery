@@ -1,15 +1,14 @@
 {
   "service": "bes-carenex",
-  "port": 5324,
   "status": "online",
-  "public_url": "https://paul-toner-common-bowl.trycloudflare.com",
-  "url": "https://paul-toner-common-bowl.trycloudflare.com",
-  "lan_urls": [
-    "http://10.20.0.197:5324/"
-  ],
-  "updated_at": "2026-12-28T21:36:45.700893+00:00",
-  "version": "2.10.0-r6p487",
-  "build": "CARENEX-V2.10-RECOVERY-REACHABILITY-PHARMACY-LESSONS",
-  "release": "bes CARENEX V1.24",
-  "published": false
+  "zip_version": "V1.34",
+  "version": "1.33.0",
+  "release": "bes CARENEX V1.33",
+  "build": "CARENEX-V1.33-SMOOTH-LANGUAGE-SWITCH",
+  "port": 5318,
+  "url": "https://smith-million-inns-avatar.trycloudflare.com",
+  "public_url": "https://smith-million-inns-avatar.trycloudflare.com",
+  "health_url": "https://smith-million-inns-avatar.trycloudflare.com/api/__runtime-health",
+  "updated_at": "2026-12-29T11:26:23.856440Z",
+  "source": "termux-cloudflare"
 }
