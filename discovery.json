@@ -1,14 +1,14 @@
 {
   "service": "bes-carenex",
   "status": "online",
-  "zip_version": "V1.34",
-  "version": "1.33.0",
-  "release": "bes CARENEX V1.33",
-  "build": "CARENEX-V1.33-SMOOTH-LANGUAGE-SWITCH",
+  "zip_version": "V1.35",
+  "version": "1.35.0",
+  "release": "bes CARENEX V1.35",
+  "build": "CARENEX-V1.35-ROLE-EXECUTION",
   "port": 5318,
-  "url": "https://smith-million-inns-avatar.trycloudflare.com",
-  "public_url": "https://smith-million-inns-avatar.trycloudflare.com",
-  "health_url": "https://smith-million-inns-avatar.trycloudflare.com/api/__runtime-health",
-  "updated_at": "2026-12-29T11:26:23.856440Z",
+  "url": "https://preference-defendant-success-intranet.trycloudflare.com",
+  "public_url": "https://preference-defendant-success-intranet.trycloudflare.com",
+  "health_url": "https://preference-defendant-success-intranet.trycloudflare.com/api/__runtime-health",
+  "updated_at": "2026-12-29T12:53:49.941840+00:00",
   "source": "termux-cloudflare"
 }
