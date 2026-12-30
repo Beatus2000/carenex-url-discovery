@@ -2,9 +2,9 @@
   "service": "bes-carenex",
   "port": 5318,
   "status": "online",
-  "public_url": "https://predict-sacramento-chief-families.trycloudflare.com",
-  "url": "https://predict-sacramento-chief-families.trycloudflare.com",
+  "public_url": "https://face-explained-yearly-intro.trycloudflare.com",
+  "url": "https://face-explained-yearly-intro.trycloudflare.com",
   "version": "1.47.0",
   "build": "CARENEX-V1.47-WORKLOCK-DESTRUCTIVE-ADMIN",
-  "updated_at": "2026-12-30T20:24:30.546Z"
+  "updated_at": "2026-12-30T20:25:40.735Z"
 }
