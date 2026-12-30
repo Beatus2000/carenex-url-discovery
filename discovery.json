@@ -1,10 +1,10 @@
 {
   "service": "bes-carenex",
   "port": 5318,
-  "status": "online",
-  "public_url": "https://baghdad-vienna-filed-morgan.z1.trycloudflare.com",
-  "url": "https://baghdad-vienna-filed-morgan.z1.trycloudflare.com",
-  "version": "1.47.0",
-  "build": "CARENEX-V1.47-WORKLOCK-DESTRUCTIVE-ADMIN",
-  "updated_at": "2026-12-30T20:32:49.006Z"
+  "status": "offline",
+  "public_url": "",
+  "url": "",
+  "version": "1.51.0",
+  "build": "CARENEX-V1.51-OWNER-TRUST-MIGRATION-AND-CONNECTION-MONITOR",
+  "updated_at": "2026-12-30T21:09:03.445Z"
 }
