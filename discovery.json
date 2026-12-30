@@ -2,9 +2,9 @@
   "service": "bes-carenex",
   "port": 5318,
   "status": "online",
-  "public_url": "https://juvenile-carefully-citizen-roommate.trycloudflare.com",
-  "url": "https://juvenile-carefully-citizen-roommate.trycloudflare.com",
+  "public_url": "https://api.trycloudflare.com",
+  "url": "https://api.trycloudflare.com",
   "version": "1.53.0",
   "build": "CARENEX-V1.53-DIRECT-FROM-V150-CLEAN",
-  "updated_at": "2026-12-30T22:07:45.674Z"
+  "updated_at": "2026-12-30T22:09:14.401Z"
 }
