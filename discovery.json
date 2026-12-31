@@ -1,10 +1,15 @@
 {
   "service": "bes-carenex",
   "port": 5318,
-  "status": "online",
-  "public_url": "https://jewellery-restoration-developmental-bryan.trycloudflare.com",
+  "status": "ONLINE",
+  "public_url": "https://hunter-pitch-references-mitchell.trycloudflare.com",
   "url": "https://jewellery-restoration-developmental-bryan.trycloudflare.com",
-  "version": "1.55.0",
+  "version": "1.56.0",
   "build": "CARENEX-V1.55-MANUAL-CATALOGUE-EXACT-INVENTORY",
-  "updated_at": "2026-12-31T04:36:44.746Z"
+  "updated_at": "2026-12-31T05:07:09.048243+00:00",
+  "release": "bes CARENEX V1.56 STANDALONE",
+  "versionCode": 156,
+  "local_url": "http://127.0.0.1:5318",
+  "wifi_url": "http://10.7.87.202:5318",
+  "hotspot_url": "OFFLINE"
 }
