@@ -2,14 +2,14 @@
   "service": "bes-carenex",
   "port": 5321,
   "status": "ONLINE",
-  "public_url": "https://onto-deutschland-diy-popularity.trycloudflare.com",
+  "public_url": "https://examining-josh-reducing-pros.trycloudflare.com",
   "url": "https://jewellery-restoration-developmental-bryan.trycloudflare.com",
   "version": "1.60.0",
   "build": "CARENEX-V1.60-WORKLOCK-RESPONSIVE",
-  "updated_at": "2026-12-31T22:10:08.578Z",
+  "updated_at": "2026-12-31T22:35:34.503Z",
   "release": "bes CARENEX V1.60 STANDALONE",
   "versionCode": 160,
   "local_url": "http://127.0.0.1:5321",
-  "wifi_url": "http://10.7.87.202:5321",
+  "wifi_url": "OFFLINE",
   "hotspot_url": "OFFLINE"
 }
