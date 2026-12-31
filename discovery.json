@@ -2,14 +2,14 @@
   "service": "bes-carenex",
   "port": 5319,
   "status": "ONLINE",
-  "public_url": "https://greg-functionality-mapping-come.trycloudflare.com",
+  "public_url": "https://mixing-reviews-expressions-effective.trycloudflare.com",
   "url": "https://jewellery-restoration-developmental-bryan.trycloudflare.com",
   "version": "1.58.0",
   "build": "CARENEX-V1.58-ANDROID-GESTURE-NAV-REFRESH",
-  "updated_at": "2026-12-31T18:02:09.066981+00:00",
+  "updated_at": "2026-12-31T18:10:11.838344+00:00",
   "release": "bes CARENEX V1.58 STANDALONE",
   "versionCode": 158,
   "local_url": "http://127.0.0.1:5319",
-  "wifi_url": "http://10.7.87.202:5319",
+  "wifi_url": "OFFLINE",
   "hotspot_url": "OFFLINE"
 }
