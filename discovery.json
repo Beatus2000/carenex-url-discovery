@@ -2,9 +2,9 @@
   "service": "bes-carenex",
   "port": 5318,
   "status": "online",
-  "public_url": "https://popularity-pmid-periods-objects.trycloudflare.com",
-  "url": "https://popularity-pmid-periods-objects.trycloudflare.com",
+  "public_url": "https://edge-ave-humanitarian-tips.trycloudflare.com",
+  "url": "https://edge-ave-humanitarian-tips.trycloudflare.com",
   "version": "1.55.0",
   "build": "CARENEX-V1.55-MANUAL-CATALOGUE-EXACT-INVENTORY",
-  "updated_at": "2026-12-31T03:14:00.962Z"
+  "updated_at": "2026-12-31T03:19:07.525Z"
 }
