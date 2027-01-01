@@ -1,15 +1,14 @@
 {
   "service": "bes-carenex",
-  "port": 5321,
-  "status": "ONLINE",
-  "public_url": "https://dealtime-conferencing-boston-temple.trycloudflare.com",
-  "url": "https://jewellery-restoration-developmental-bryan.trycloudflare.com",
-  "version": "1.60.0",
-  "build": "CARENEX-V1.60-WORKLOCK-RESPONSIVE",
-  "updated_at": "2027-01-01T01:06:45.775Z",
-  "release": "bes CARENEX V1.60 STANDALONE",
-  "versionCode": 160,
-  "local_url": "http://127.0.0.1:5321",
-  "wifi_url": "OFFLINE",
-  "hotspot_url": "OFFLINE"
+  "release": "bes CARENEX V1.66 STANDALONE",
+  "version": "1.66.0",
+  "versionCode": 166,
+  "build": "CARENEX-V1.66-STRICT-FILTER-EXTRACTION",
+  "port": 5327,
+  "status": "online",
+  "local_url": "http://127.0.0.1:5327",
+  "wifi_url": "http://10.7.87.202:5327",
+  "hotspot_url": "OFFLINE",
+  "public_url": "https://ties-pricing-extremely-chronicle.trycloudflare.com",
+  "updated_at": "2027-01-01T05:34:00.234014+00:00"
 }
