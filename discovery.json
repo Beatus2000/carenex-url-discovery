@@ -9,6 +9,6 @@
   "local_url": "http://127.0.0.1:5327",
   "wifi_url": "OFFLINE",
   "hotspot_url": "OFFLINE",
-  "public_url": "OFFLINE",
-  "updated_at": "2027-01-01T06:31:15.623749+00:00"
+  "public_url": "https://encounter-starter-seeds-hardware.trycloudflare.com",
+  "updated_at": "2027-01-01T06:35:27.051597+00:00"
 }
