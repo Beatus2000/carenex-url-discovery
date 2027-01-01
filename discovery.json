@@ -7,8 +7,8 @@
   "port": 5327,
   "status": "online",
   "local_url": "http://127.0.0.1:5327",
-  "wifi_url": "http://10.7.87.202:5327",
+  "wifi_url": "OFFLINE",
   "hotspot_url": "OFFLINE",
-  "public_url": "https://terrace-concerns-browsers-measurement.trycloudflare.com",
-  "updated_at": "2027-01-01T05:45:44.559723+00:00"
+  "public_url": "OFFLINE",
+  "updated_at": "2027-01-01T05:59:55.743248+00:00"
 }
