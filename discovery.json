@@ -7,8 +7,8 @@
   "port": 5327,
   "status": "online",
   "local_url": "http://127.0.0.1:5327",
-  "wifi_url": "OFFLINE",
+  "wifi_url": "http://10.10.19.92:5327",
   "hotspot_url": "OFFLINE",
-  "public_url": "https://wichita-piece-globe-enjoy.trycloudflare.com",
-  "updated_at": "2027-01-01T07:22:47.892316+00:00"
+  "public_url": "https://view-deferred-consoles-delivering.trycloudflare.com",
+  "updated_at": "2027-01-01T07:39:09.588444+00:00"
 }
